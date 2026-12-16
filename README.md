@@ -1,2 +1,2 @@
 # MyProject
-Repository baru dari PC lokal
+1. Setup Environtment GIT
