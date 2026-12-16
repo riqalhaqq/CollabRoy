@@ -1,2 +1,2 @@
 # MyProject
-Repository baru dari PC lokal
+Raihan Ash Sidiq - Gamelab
